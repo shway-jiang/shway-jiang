@@ -29,5 +29,5 @@ Data & Business Analyst in Canada. I have 5+ years of experience turning messy d
 ---
 
 ### 📫 Connect
-- 📄 [Resume](https://drive.google.com/open?id=1vFQRvz0nWZ7Ms_9uzM5k9rboVZ1hScfp9CJTEDWj7Lc)
+- 📄 [Resume](https://drive.google.com/file/d/1iQHnPrFZmfQqD0BjH1eW94cZ03eGcChm/view)
 - ✉️ xuejiang.ca@gmail.com

@@ -2,12 +2,14 @@
 
 Data & Business Analyst in Canada. I have 5+ years of experience turning messy data into decisions: SQL, Python, Power BI and predictive modelling, with AI-assisted workflows.
 
+📍 Open to data and business analyst roles across Canada · willing to relocate · Canadian citizen
+
 ---
 
 ### 🛠️ Technical stack
-- **Languages:** SQL (BigQuery), Python (Pandas, NumPy, scikit-learn, statsmodels), SAS, MATLAB
-- **BI & tools:** Power BI, Tableau, Excel, Jupyter
-- **Focus areas:** e-commerce & marketing analytics, predictive modelling & forecasting, process automation, AIGC workflows
+- **Languages:** SQL (BigQuery), Python (Pandas, NumPy, scikit-learn, statsmodels), SAS
+- **BI & tools:** Power BI, Excel, Jupyter
+- **Focus areas:** customer & marketing analytics, predictive modelling & forecasting, reporting automation
 
 ---
 
